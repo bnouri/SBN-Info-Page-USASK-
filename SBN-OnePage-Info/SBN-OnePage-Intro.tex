@@ -1,0 +1,180 @@
+% !TeX program = xelatex
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Academic CV Template
+%
+% This template has been downloaded from:
+% https://www.latextemplates.com
+%
+% Original author:
+% Rensselaer Polytechnic Institute
+% (http://www.rpi.edu/dept/arc/training/latex/resumes/)
+%
+% Modified by:
+% Vel (vel@latextemplates.com)
+%
+% License:
+% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[letterpaper, 10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[left=1in, right=1in, bottom=0.7in, top=0.7in]{geometry}
+\usepackage{graphicx,setspace,fancyhdr,longtable,multirow,enumitem,array}
+\usepackage{hyperref,ifthen,hyphenat,everypage,comment,amsmath}
+\usepackage{libertine,pifont,fontawesome}
+\usepackage{academicons}
+%\usepackage{academicons}  %% Compiled with xelatex
+\usepackage[utf8]{inputenc}
+\usepackage[libertine]{newtxmath}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{bibentry} %Bibliography
+\hypersetup{colorlinks=true, linkcolor=RoyalBlue, urlcolor=RoyalBlue}
+%% ---------------------------------------------------------------------------
+% Page numbering and style
+\pagestyle{fancy}
+\fancyhf{} % Clear all header and footer fields
+\setlength{\topskip   }{10pt}  %header to the top of paper
+\setlength{\headheight}{20pt}  %height of the header
+\setlength{\headsep   }{10pt}  %header to the first line
+\fancyfoot[C]{\itshape \footnotesize Page~\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+%% ---------------------------------------------------------------------------
+
+\definecolor{myblue}{RGB}{29,57,127}
+\newcommand{\seticon}[1]{\textcolor{myblue}{\csname #1\endcsname}}
+\newcommand{\packed}{\setlength\topsep{-2pt}\setlength\itemsep{-2pt}\setlength\parskip{0pt} \setlength\parsep{-1pt}}
+
+%% ---------------------------------------------------------------------------
+\usepackage[most]{tcolorbox}
+%%---SBN---
+\tcbuselibrary{skins,breakable}
+\newtcolorbox{SBN}[1][]{
+    colback=white,
+    left=0.5ex, top=0pt, arc=0pt, outer arc=0pt,
+    enlarge left by=2cm,
+    enlarge right by=-\dimexpr0.7in+\parindent\relax,
+    right=\dimexpr1in+\parindent\relax,
+    frame hidden,
+    leftrule=0pt, rightrule=0pt, toprule=0pt, bottomrule=0pt,
+    breakable, nobeforeafter,
+    enhanced jigsaw,
+    overlay={
+        \node[anchor=north east,inner ysep=0pt,align=left,text width=1.75cm]
+        at ([yshift=-1.05ex]frame.north west){#1};
+    },
+    before=\vskip2\itemsep\noindent
+}
+%% ---------------------------------------------------------------------------
+\definecolor{myMaroon}{HTML}{800000}
+\definecolor{mySiemens}{HTML}{009999}
+\newcommand{\BEST}[1]{\newline\textcolor{myMaroon}{\underline{\emph{\small (#1)}}}\vspace*{4pt}}
+\newcommand{\ADD}[1]{\textbf{\small #1}}
+\def\ME{\textsuperscript{\color{myMaroon}{\ddag}}}
+
+\newcommand{\REG}[1]{\mbox{#1\textsuperscript{\textregistered}}}
+\renewcommand{\baselinestretch}{1.15}
+\newcommand{\ttl}[1]{\nohyphens{\textcolor{OliveGreen}{#1}}}
+
+\newcommand{\OTTAWA}{221~Cabrelle~Place,~Ottawa,~ON,~CANADA~~K4M~0A9}
+\newcommand{\SASK}{Office~3B56, Engineering~Building, 57~Campus~Dr., Saskatoon,~SK, Canada~~S7N~5A9}
+\newcommand{\officelocation}{\faMapMarker\ ~Room~3B56, Engineering~Building, 57~Campus~Dr., Saskatoon,~SK, Canada~~S7N~5A9}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% ===========================================================
+%% ***          Header: Name, Address, etc.                ***
+%% ===========================================================
+\noindent{{\Large S.-Behzad Nouri}, {\small Ph.D., P.Eng.}}
+{\color[rgb]{0.2,0.2,0.2} \hrule}
+\setlength{\tabcolsep}{0pt} % Set spacing between columns
+\raggedright
+% ------------------------------------------------------------
+% --- Contact info. ---
+% ------------------------------------------------------------
+\begin{center}
+	{\small%
+	\color{RoyalBlue}{\faPhoneSquare\ +1 306 966 1677}}~~$\mid$~~%
+	\href{mailto:nouri@usask.ca}{\faEnvelope\ nouri(at)usask.ca}~~$\mid$~~%
+	\href{https://bnouri.github.io/}{\faGlobe}~~$\mid$~~%
+	\href{https://www.linkedin.com/in/s-behzad-nouri-ph-d-p-eng-mieee-8b111429/?skipRedirect=true/}{\faLinkedinSquare}~~$\mid$~~%
+	\href{https://github.com/bnouri}{\faGithub}~~$\mid$~~%
+	\href{https://scholar.google.com/citations?user=2_Qj8WgAAAAJ&hl=en&oi=ao}{\aiGoogleScholar}\\
+	\color{RoyalBlue}{\small\officelocation}\\
+\end{center}
+\vspace*{-0.25\baselineskip}
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.15\linewidth]{sbn24.jpg}
+\end{figure}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{longtable}{p{2.5cm}p{14cm}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	%%%%%   Section: Research interests   %%%%%
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+    \nohyphens{\textcolor{OliveGreen}{About}} & 
+    Behzad Nouri is an Associate Professor and the Siemens EDA Chair in Electronic Design Automation in the Department of Electrical and Computer Engineering at the University of Saskatchewan. He received his M.Sc. and Ph.D. degrees in Electrical and Computer Engineering from Carleton University.
+    \vspace{0.5\baselineskip}
+    Prior to his current appointment, Dr. Nouri was employed as a Postdoctoral Research Associate and also served as Adjunct Research Professor at Carleton University from 2014 to 2022. He additionally contributes substantial industrial experience to his academic profile, having first occupied early-stage research and development (R\&D) positions in the telecommunications sector and subsequently holding advanced engineering roles within the Circuit Simulation R\&D groups at Cadence Design Systems (2022–2025) and Siemens EDA (2025–2026).\\
+    & \\
+
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	%%%%%     Professional Highlights     %%%%%
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    \nohyphens{\textcolor{OliveGreen}{Professional Highlights}} & 
+    Dr. Nouri has authored over 32 refereed publications across IEEE journals, conferences, and book chapters. He is an active reviewer for several IEEE transactions and serves on multiple technical program committees. He is A registered Professional Engineer (P.Eng.).\\
+    & \\
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	%%%%%   Section: Research interests   %%%%%
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    
+	\nohyphens{\textcolor{OliveGreen}{Research Areas:}} &
+    Dr. Nouri’s research focuses on physics-informed machine learning and advanced techniques for the electronic design automation (EDA) of VLSI and high-speed analog (RF) circuits, including:
+    \begin{itemize}
+	%\textbf{Emerging Technologies:}
+	\item Applications of Generative AI and Machine Learning in EDA,
+    \item Machine learning methods for accurate, high-dimensional uncertainty quantification,
+    %
+	%\textbf{Advanced Design \& Analysis:}
+	\item Variability-Aware Design,
+	%
+	%\textbf{Core Circuit Simulation \& Modeling:}
+	\item Model Order Reduction (MOR) techniques for complex system, 
+    \item Advanced data-driven macromodeling of RF and optoelectronic designs, Parameterized Multiphysics Computations,
+
+	%
+	%\textbf{High-Frequency Analysis:}
+	\item Signal and Power Integrity, 
+    \item Computational Electromagnetism,
+	%
+ 	%\textbf{Specialized Analysis:}
+	\item Noise \& Radiation Analysis, Design Optimization,        
+    \item Computational science (Numerical Techniques \& Algorithms).
+    \end{itemize}
+    \\
+	  &   \\
+
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	%%%    Awards & Honors     %%%
+	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	\nohyphens{\textcolor{OliveGreen}{Selected Awards \& Honors:}} &
+    \begin{description}
+        \item[\textbullet~~University Gold Medal,]  for outstanding doctoral research, Carleton University (2014)
+
+        \item[\textbullet~~Best Transactions Paper Award,] IEEE Transactions on Components, Packaging and Manufacturing Technology (2013)
+
+        \item[\textbullet~~Best Paper Award,] IEEE Workshop on Signal and Power Integrity (2011, 2018)
+    \end{description}
+        
+
+%%%%%%%%%%%%%%%%%
+\end{longtable}
+%%%%%%%%%%%%%%%%%
+
+
+%%----EoF---
+\end{document}
